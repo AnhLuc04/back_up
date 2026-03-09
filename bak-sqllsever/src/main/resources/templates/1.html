@@ -1,0 +1,1589 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Ford Territory Titanium X - Ưu đãi & Đăng ký lái thử</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17849386442"></script>
+    <script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-17849386442');
+</script>
+    <meta name="description" content="Ford Territory Titanium X - Giá niêm yết, ưu đãi, thông số kỹ thuật, hình ảnh và đăng ký lái thử tại Thanh Hóa Ford.">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <style>
+    :root {
+      --ford-blue: #003478;
+      --accent-orange: #ffb347;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #f4f6fb;
+      color: #222;
+    }
+
+    .section-padding { padding: 70px 0; }
+
+    /* ===== HERO ===== */
+.hero-section {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  color: #fff;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  animation: heroSlide 18s infinite ease-in-out;
+}
+
+/* lớp phủ nhẹ để chữ nổi – KHÔNG đổi màu ảnh */
+.hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35); /* có thể giảm còn 0.25 */
+  z-index: 1;
+}
+
+/* nội dung nổi lên trên ảnh */
+.hero-section > .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Animation chạy 3 ảnh */
+@keyframes heroSlide {
+  0% {
+        background-image: url("https://www.ford.com.vn/content/dam/Ford/vn/home/tabs/ford-everest-desktop.webp");
+  }
+  33% {
+
+        background-image: url("https://www.ford.com.vn/content/dam/Ford/vn/home/tabs/raptor-desktop-tab.webp");
+  }
+  66% {
+    background-image: url("https://www.ford.com.vn/content/dam/Ford/vn/home/tabs/ford-ranger-stormtrak-desktop.webp");
+  }
+  100% {
+    background-image: url("https://www.ford.com.vn/content/dam/Ford/vn/home/tabs/territory-tab-desktop.webp");
+  }
+}
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.15);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+
+    .hero-title {
+      font-size: 42px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .hero-subtitle {
+      font-size: 18px;
+      opacity: 0.9;
+      margin-bottom: 24px;
+    }
+
+    .hero-cta-main {
+      padding: 14px 36px;
+      border-radius: 999px;
+      border: none;
+      background: var(--accent-orange);
+      font-weight: 700;
+      transition: 0.25s;
+    }
+
+    .hero-cta-main:hover {
+      background: #ffc861;
+      transform: translateY(-2px);
+    }
+
+    /* ===== FORM ===== */
+    .glass-form {
+      background: rgba(255,255,255,.95);
+      padding: 28px 26px;
+      border-radius: 22px;
+      box-shadow: 0 20px 45px rgba(0,0,0,0.2);
+    }
+
+    .glass-form h3 {
+      text-align: center;
+      font-weight: 700;
+      color: var(--ford-blue);
+      margin-bottom: 16px;
+    }
+
+    .glass-form label {
+      font-weight: 500;
+      font-size: 14px;
+      margin-top: 8px;
+    }
+
+    .glass-form input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid #ccc;
+      transition: 0.2s;
+    }
+
+    .glass-form input:focus {
+      border-color: var(--ford-blue);
+      outline: none;
+      box-shadow: 0 0 0 2px rgba(0,52,120,0.15);
+    }
+
+    .btn-submit {
+      width: 100%;
+      padding: 14px 0;
+      background: var(--ford-blue);
+      color: #fff;
+      font-weight: 700;
+      border-radius: 999px;
+      border: none;
+      margin-top: 14px;
+      transition: 0.2s;
+    }
+
+    .btn-submit:hover {
+      background: #014a9c;
+      transform: translateY(-1px);
+    }
+
+    /* ===== SLIDER ===== */
+    .carousel-inner img {
+      border-radius: 22px;
+      box-shadow: 0 18px 45px rgba(0,0,0,0.4);
+    }
+
+    /* ===== TITLES ===== */
+    .section-title {
+      text-align: center;
+      font-weight: 700;
+      color: var(--ford-blue);
+      margin-bottom: 36px;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #020617;
+      color: #e5e7eb;
+      padding: 26px 0;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .hero-title { font-size: 30px; }
+    }
+/* ===== FORM LÀM ĐẸP ===== */
+.glass-form {
+  background: rgba(255,255,255,0.98);
+  padding: 40px 34px;
+  border-radius: 28px;
+  max-width: 520px;
+  margin: auto;
+
+  /* tăng độ nổi khối */
+  box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+
+  /* viền trên tạo điểm nhấn */
+  border-top: 6px solid var(--ford-blue);
+}
+
+.glass-form h3 {
+  text-align: center;
+  font-weight: 800;
+  color: var(--ford-blue);
+  font-size: 24px;
+  margin-bottom: 22px;
+}
+
+.glass-form label {
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.glass-form input,
+.glass-form select {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: #fff;
+  border: 1.5px solid #cfd6e6;
+  transition: 0.25s;
+  font-size: 15px;
+}
+
+.glass-form input:focus,
+.glass-form select:focus {
+  border-color: var(--ford-blue);
+  box-shadow: 0 0 0 3px rgba(0,52,120,0.15);
+  outline: none;
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 16px 0;
+  background: var(--ford-blue);
+  color: #fff;
+  font-weight: 700;
+  border-radius: 999px;
+  border: none;
+  margin-top: 20px;
+  transition: 0.25s;
+  font-size: 17px;
+}
+
+.btn-submit:hover {
+  background: #0158b9;
+  transform: translateY(-2px);
+}
+
+/* Căn giữa form & tăng chiều rộng */
+#formSection .row {
+  justify-content: center;
+}
+
+@media(max-width:768px){
+  .glass-form {
+    max-width: 90%;
+    padding: 32px 26px;
+  }
+}
+.error-message {
+    color: red;
+    font-size: 13px;
+    margin-top: 3px;
+    display: block;
+}
+
+input.error {
+    border: 2px solid red !important;
+}
+.feature-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 26px 22px;
+  height: 100%;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+  transition: 0.25s;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+}
+
+.feature-icon {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+.version-card {
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+  transition: all .3s ease;
+}
+
+.version-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 35px rgba(0,0,0,0.12);
+}
+
+.car-thumb {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  background: #fff;
+  padding: 12px;
+}
+
+.version-card-body {
+  padding: 14px 16px 18px;
+}
+.gallery-img {
+  cursor: zoom-in;
+  transition: 0.25s;
+}
+
+.gallery-img:hover {
+  transform: scale(1.02);
+}
+
+/* Ảnh trong modal */
+.modal-img {
+  width: 100%;
+  height: auto;
+}
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background:#f4f6f9;
+}
+.section-padding{
+  padding:70px 0;
+}
+.section-title{
+  font-weight:700;
+  color:#003478;
+  margin-bottom:40px;
+  text-align:center;
+}
+.version-card{
+  background:#fff;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 4px 12px rgba(0,0,0,.1);
+  transition:.3s;
+}
+.version-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 12px 28px rgba(0,0,0,.2);
+}
+.car-thumb{
+  width:100%;
+  height:200px;
+  object-fit:contain;
+}
+.version-card-body{
+  padding:15px;
+}
+.car-detail{
+  background:#fff;
+  padding:40px;
+  border-radius:14px;
+  box-shadow:0 6px 18px rgba(0,0,0,.1);
+  margin-bottom:60px;
+}
+h3{
+  color:#003478;
+  font-weight:700;
+}
+ul li{
+  margin-bottom:8px;
+}
+.badge-ford{
+  background:#003478;
+}
+a{text-decoration:none;color:inherit;}
+body{
+    background:#f8fafc;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.section-padding{
+    padding:60px 0;
+}
+
+.section-title{
+    text-align:center;
+    font-weight:700;
+    margin-bottom:40px;
+}
+
+.version-card{
+    display:block;
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+    text-decoration:none;
+    color:#000;
+    box-shadow:0 8px 24px rgba(0,0,0,.08);
+    transition:.3s;
+}
+.version-card:hover{
+    transform:translateY(-6px);
+}
+
+.car-thumb{
+    width:100%;
+    height:200px;
+    object-fit:contain;
+    background:#fff;
+}
+
+.version-card-body{
+    padding:15px;
+}
+
+.badge-ford{
+    background:#003478;
+    padding:8px 14px;
+    font-size:14px;
+}
+
+/* ===== CHI TIẾT XE ===== */
+.car-detail{
+    display:none;
+    margin-top:40px;
+    animation:fadeIn .4s ease;
+}
+.version-card {
+  display: block;
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,.08);
+  text-decoration: none;
+  transition: transform .25s ease, box-shadow .25s ease;
+  height: 100%;
+}
+
+.version-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0,0,0,.12);
+}
+
+/* ẢNH XE */
+.car-thumb {
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+  background: #f6f7f9;
+  padding: 12px;
+}
+
+/* BODY */
+.version-card-body {
+  padding: 12px 14px 14px;
+}
+
+/* MOBILE */
+@media (max-width: 576px) {
+  .car-thumb {
+    height: 150px;
+    padding: 10px;
+  }
+
+  .version-card-body h5 {
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+
+  .version-card-body p {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .section-title {
+    font-size: 20px;
+    margin-bottom: 14px;
+  }
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+  .car-thumb {
+    height: 170px;
+  }
+</style>
+</head>
+
+<body>
+
+<!-- ================= HERO ================= -->
+<section class="hero-section">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+                <div class="hero-badge">NEW • TERRITORY TITANIUM X</div>
+
+                <h1 class="hero-title mb-3">
+                    SUV 5 chỗ cao cấp<br>Đậm chất Ford toàn cầu
+                </h1>
+
+                <p class="hero-subtitle">
+                    Đăng ký lái thử ngay hôm nay – Nhận báo giá & ưu đãi tốt nhất tại Thanh Hóa Ford.
+                </p>
+
+                <button class="hero-cta-main"
+                        onclick="document.getElementById('formSection').scrollIntoView({behavior:'smooth'})">
+                    Đăng ký lái thử ngay
+                </button>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================= FORM ================= -->
+<section id="formSection" class="section-padding" style="background:#e5ecf8;">
+    <div class="container">
+        <h2 class="section-title">
+            Đăng ký tư vấn & lái thử
+        </h2>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-5">
+
+                <div class="glass-form">
+
+                    <h3>Nhận báo giá & ưu đãi</h3>
+
+                    <form id="leadForm" data-name="duanthf">
+
+                        <label>Họ và tên</label>
+                        <input type="text" name="customerName" placeholder="Nhập họ tên" required>
+
+                        <label>Số điện thoại</label>
+                        <input type="tel" id="phoneNumber" name="phoneNumber"
+                               placeholder="Nhập số điện thoại" required>
+
+                        <span id="phoneError" class="error-message"></span>
+
+
+
+                        <label>Dòng xe quan tâm</label>
+                        <select name="interestedCarModel" required>
+                            <option value="">— Chọn dòng xe —</option>
+                            <option value="Ford Ranger">Ford Ranger</option>
+                            <option value="Ford Ranger Raptor">Ford Ranger Raptor</option>
+                            <option value="Ford Everest">Ford Everest</option>
+                            <option value="Ford Territory">Ford Territory</option>
+                            <option value="Ford Explorer">Ford Explorer</option>
+                            <option value="Ford Transit">Ford Transit</option>
+                            <option value="Mustang Mach-E">Mustang Mach-E</option>
+                            <option value="Mustang GT">Mustang GT</option>
+                        </select>
+
+                        <input type="hidden" name="pageUrl" value="territory-landing">
+
+                        <button type="submit" class="btn-submit">
+                            Gửi đăng ký
+                        </button>
+
+                        <p id="formMessage" class="mt-2 text-center fw-bold"></p>
+                    </form>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container">
+        <h2 class="section-title">Thư viện ảnh</h2>
+
+        <div id="galleryCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner gallery-card">
+
+                <div class="carousel-item active">
+                    <img src="https://www.ford.com.vn/content/dam/Ford/vn/home/tabs/ford-ranger-stormtrak-desktop.webp"
+                         class="gallery-img"
+                         alt="Ford Ranger"
+                         onclick="openImage(this.src)">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://www.ford.com.vn/content/dam/Ford/vn/home/tabs/ford-everest-desktop.webp"
+                         class="gallery-img"
+                         alt="Ford Everest"
+                         onclick="openImage(this.src)">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://www.ford.com.vn/content/dam/Ford/vn/home/tabs/territory-tab-desktop.webp"
+                         class="gallery-img"
+                         alt="Ford Territory"
+                         onclick="openImage(this.src)">
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button"
+                    data-bs-target="#galleryCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button"
+                    data-bs-target="#galleryCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </div>
+</section>
+<!-- ================= DANH MỤC XE ================= -->
+<section class="section-padding">
+    <div class="container">
+        <h2 class="section-title">Danh mục các dòng xe Ford</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4 col-sm-6">
+                <a href="javascript:void(0)" class="version-card" onclick="showCar('ranger')">
+                    <img src="https://thanhhoaford.com.vn/wp-content/uploads/2024/04/P703_VN_STORMTRAK_DBL_PantherC_4WD_PartTime_ArcticWhite_PMYFU_Showroom_0.png" class="car-thumb">
+                    <div class="version-card-body text-center">
+                        <h5 class="fw-bold">Ford Ranger</h5>
+                        <p class="small text-muted mb-0">Bán tải số 1 Việt Nam</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <a href="javascript:void(0)" class="version-card" onclick="showCar('raptor')">
+                    <img src="https://thanhhoaford.com.vn/wp-content/uploads/2020/07/raptor.jpg" class="car-thumb">
+                    <div class="version-card-body text-center">
+                        <h5 class="fw-bold">Ranger Raptor</h5>
+                        <p class="small text-muted mb-0">Off-road hiệu năng cao</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <a href="javascript:void(0)" class="version-card" onclick="showCar('everest')">
+                    <img src="https://thanhhoaford.com.vn/wp-content/uploads/2024/04/U704_VN_Platinum_2L_PantherC_4x4_CJDAS_Roof_Black_SnowFlakeWhite_PMYE9_showroom_0.png" class="car-thumb">
+                    <div class="version-card-body text-center">
+                        <h5 class="fw-bold">Ford Everest</h5>
+                        <p class="small text-muted mb-0">SUV 7 chỗ khung gầm rời</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <a href="javascript:void(0)" class="version-card" onclick="showCar('territory')">
+                    <img src="https://thanhhoaford.com.vn/wp-content/uploads/2022/10/titanium-plus.jpg" class="car-thumb">
+                    <div class="version-card-body text-center">
+                        <h5 class="fw-bold">Ford Territory</h5>
+                        <p class="small text-muted mb-0">SUV đô thị công nghệ</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <a href="javascript:void(0)" class="version-card" onclick="showCar('transit')">
+                    <img src="https://thanhhoaford.com.vn/wp-content/uploads/2024/07/transit-premium.webp" class="car-thumb">
+                    <div class="version-card-body text-center">
+                        <h5 class="fw-bold">Ford Transit</h5>
+                        <p class="small text-muted mb-0">Xe thương mại bền bỉ</p>
+                    </div>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================= CHI TIẾT XE ================= -->
+<section id="carDetailSection" class="section-padding container">
+
+    <!-- ⚠️ GIỮ NGUYÊN NỘI DUNG DÀI CỦA BẠN – CHỈ BỌC DIV -->
+
+    <div id="ranger" class="car-detail">
+        <span class="badge badge-ford text-white mb-3">FORD RANGER</span>
+        <section class="section-padding">
+            <div class="container">
+
+                <h1 class="fw-bold text-primary mb-4">Ford Ranger</h1>
+                <div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-9d6595d7 wp-block-columns-is-layout-flex">
+                    <div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+                        <figure class="wp-block-image size-full"><picture><source srcset="https://thanhhoaford.com.vn/wp-content/uploads/2025/11/card-1-desktop-mobile.webp 656w,https://thanhhoaford.com.vn/wp-content/uploads/2025/11/card-1-desktop-mobile-398x300.webp 398w" sizes="auto, (max-width: 656px) 100vw, 656px" type="image/webp"><img src="https://thanhhoaford.com.vn/wp-content/uploads/2025/11/card-1-desktop-mobile.webp" height="495" width="656" srcset="https://thanhhoaford.com.vn/wp-content/uploads/2025/11/card-1-desktop-mobile.webp 656w, https://thanhhoaford.com.vn/wp-content/uploads/2025/11/card-1-desktop-mobile-398x300.webp 398w" sizes="auto, (max-width: 656px) 100vw, 656px" class="wp-image-2312 sp-no-webp" alt="" loading="lazy" decoding="async"> </picture></figure>
+
+
+
+                        <p>Thiết kế vững chãi</p>
+
+
+
+                        <p>Chiều rộng thân xe được tăng thêm 50mm để xe thêm chắc chắn và linh hoạt, chiều dài cơ sở cũng được tăng thêm để chiếc xe thêm cân bằng với phần đầu xe, giúp chiếc xe luôn trong tư thế sẵn sàng chinh phục mọi địa hình</p>
+                    </div>
+
+
+
+                    <div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+                        <figure class="wp-block-image size-full"><picture><source srcset="https://thanhhoaford.com.vn/wp-content/uploads/2025/11/card-2-desktop-mobile.webp 656w,https://thanhhoaford.com.vn/wp-content/uploads/2025/11/card-2-desktop-mobile-398x300.webp 398w" sizes="auto, (max-width: 656px) 100vw, 656px" type="image/webp"><img src="https://thanhhoaford.com.vn/wp-content/uploads/2025/11/card-2-desktop-mobile.webp" height="495" width="656" srcset="https://thanhhoaford.com.vn/wp-content/uploads/2025/11/card-2-desktop-mobile.webp 656w, https://thanhhoaford.com.vn/wp-content/uploads/2025/11/card-2-desktop-mobile-398x300.webp 398w" sizes="auto, (max-width: 656px) 100vw, 656px" class="wp-image-2313 sp-no-webp" alt="" loading="lazy" decoding="async"> </picture></figure>
+
+
+
+                        <p>Vành hợp kim bền bỉ</p>
+
+
+
+                        <p>Vành hợp kim là lưạ chọn hoàn hảo để lái xe trong những điều kiện gồ ghề, phiên bản Ranger XL được trang bị mâm xe thép 16 inch chắc chắn và bền bỉ.</p>
+                    </div>
+                </div>
+                <div class="container thongsoxe p-top-30 p-bottom-30">
+
+                    <div type="button" class="accordion">Động cơ xe &amp; Hộp số</div>
+                    <div class="panel" style="display: none;">
+                        <div class="row thongso-ct">
+                            <ul>
+                                <li><span class="body1-regular-black">2.0L Turbo Diesel i4 TDCi</span></li>
+                                <li>170 (125 KW) / 3500</li>
+                                <li>405 Nm/ 1750-2500 rpm</li>
+                                <li>6 số tay</li>
+                            </ul>
+                        </div>
+                    </div>
+
+
+                    <div type="button" class="accordion">Hệ thống dẫn động của xe</div>
+                    <div class="panel">
+                        <div class="row thongso-ct">
+                            <ul>
+                                <li>Dẫn động hai cầu chủ động</li>
+                            </ul>
+                        </div>
+                    </div>
+
+
+                    <div type="button" class="accordion">Bánh xe</div>
+                    <div class="panel">
+                        <div class="row thongso-ct">
+                            <ul>
+                                <li>Mâm xe thép 16 inch</li>
+                            </ul>
+                        </div>
+                    </div>
+
+
+                    <div type="button" class="accordion">Khoang lái xe</div>
+                    <div class="panel">
+                        <div class="row thongso-ct">
+                            <ul>
+                                <li>Cụm đồng hồ kỹ thuật số 8 inch</li>
+                            </ul>
+                        </div>
+                    </div>
+
+
+                    <div type="button" class="accordion">Hệ thống giải trí trên ô tô</div>
+                    <div class="panel">
+                        <div class="row thongso-ct">
+                            <ul>
+                                <li><span class="body1-regular-black">Màn hình LED dọc 10 inch với SYNC®4</span></li>
+                                <li><span class="body1-regular-black">Kết nối không dây với Apple CarPlay®&nbsp;và Android Auto<sup>TM</sup></span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+
+                    <div type="button" class="accordion">Ghế xe</div>
+                    <div class="panel">
+                        <div class="row thongso-ct">
+                            <ul>
+                                <li>Ghế lái chỉnh tay 4 hướng</li>
+                            </ul>
+                        </div>
+                    </div>
+
+
+                    <div type="button" class="accordion">Thùng hàng phía sau &amp; các trang bị khác của xe</div>
+                    <div class="panel">
+                        <div class="row thongso-ct">
+                            <ul>
+                                <li><span class="body1-regular-black">Tích hợp bậc lên xuống thùng hàng</span></li>
+                                <li><span class="body1-regular-black">Tích hợp tấm bảo vệ thành thùng hàng</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+
+                    <script>
+    var acc = document.getElementsByClassName("accordion");
+    var i;
+
+    for (i = 0; i < acc.length; i++) {
+      acc[i].addEventListener("click", function() {
+        this.classList.toggle("active");
+        var panel = this.nextElementSibling;
+        if (panel.style.display === "block") {
+          panel.style.display = "none";
+        } else {
+          panel.style.display = "block";
+        }
+      });
+    }
+</script>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <div id="raptor" class="car-detail">
+        <span class="badge badge-ford text-white mb-3">RANGER RAPTOR</span>
+        <h1 class="fw-bold text-primary">Ford Ranger Raptor</h1>
+        <div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-9d6595d7 wp-block-columns-is-layout-flex">
+            <div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+                <figure class="wp-block-image size-full"><picture><source srcset="https://thanhhoaford.com.vn/wp-content/uploads/2023/04/raptor-2023-3.webp 610w, https://thanhhoaford.com.vn/wp-content/uploads/2023/04/raptor-2023-3-495x300.jpg 495w" sizes="auto, (max-width: 610px) 100vw, 610px" type="image/webp"><img src="https://thanhhoaford.com.vn/wp-content/uploads/2023/04/raptor-2023-3.jpg" height="370" width="610" srcset="https://thanhhoaford.com.vn/wp-content/uploads/2023/04/raptor-2023-3.jpg 610w, https://thanhhoaford.com.vn/wp-content/uploads/2023/04/raptor-2023-3-495x300.jpg 495w" sizes="auto, (max-width: 610px) 100vw, 610px" class="wp-image-1246 sp-no-webp" alt="" loading="lazy" decoding="async"> </picture></figure>
+
+
+
+                <h3 class="wp-block-heading">Thiết kế đầu xe đặc trưng</h3>
+
+
+
+                <p>Điểm nhấn then chốt phần đầu xe là chữ Ford được thiết kế dạng khối nổi cỡ lớn. Đèn LED ma trận nổi bật trong đêm, cản trước bắt thẳng vào khung xe và tấm hợp kim chắn gầm siêu cứng, tất cả đều như đang sẵn sàng mở đường dẫn lối.</p>
+            </div>
+
+
+
+            <div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+                <figure class="wp-block-image size-full"><picture><source srcset="https://thanhhoaford.com.vn/wp-content/uploads/2023/04/raptor-2023-4.webp 610w, https://thanhhoaford.com.vn/wp-content/uploads/2023/04/raptor-2023-4-495x300.jpg 495w" sizes="auto, (max-width: 610px) 100vw, 610px" type="image/webp"><img src="https://thanhhoaford.com.vn/wp-content/uploads/2023/04/raptor-2023-4.jpg" height="370" width="610" srcset="https://thanhhoaford.com.vn/wp-content/uploads/2023/04/raptor-2023-4.jpg 610w, https://thanhhoaford.com.vn/wp-content/uploads/2023/04/raptor-2023-4-495x300.jpg 495w" sizes="auto, (max-width: 610px) 100vw, 610px" class="wp-image-1247 sp-no-webp" alt="" loading="lazy" decoding="async"> </picture></figure>
+
+
+
+                <h3 class="wp-block-heading">La-zăng hợp kim địa hình</h3>
+
+
+
+                <p>Bộ la-zăng hợp kim 17 inch hầm hố dành cho đường địa hình lắp với lốp xe BF GoodRich All-Terrain K02 hiệu năng cao danh tiếng (kích thước 285/70 R17). Dù vượt núi đồi hay chạy tốc độ cao, đều đáp ứng trong mọi điều kiện.</p>
+            </div>
+        </div>
+        <div class="container thongsoxe p-top-30 p-bottom-30">
+
+            <div type="button" class="accordion">Động cơ &amp; Hộp số</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Turbo Diesel 2.0L I4 TDCI</li>
+                        <li>210 (154.5 KW) / 3750</li>
+                        <li>500 Nm/ 1750-2500 rpm</li>
+                        <li>Số tự động 10 cấp điện tử</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Hệ thống dẫn động</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Dẫn động hai cầu chủ động toàn thời gian và bán thời gian/4WD</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Lưới tản nhiệt và Đèn pha phía trước</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Lưới tản nhiệt với chữ Ford được thiết kế dạng khối nổi cỡ lớn</li>
+                        <li>Đèn LED ma trận</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Bánh xe</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Vành hợp kim nhôm đúc 17 inch</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Khoang lái</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Cụm đồng hồ kỹ thuật số 12.4 inch</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Màn hình trung tâm</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Màn hình LED dọc 12 inch với SYNC<sup>®</sup>4</li>
+                        <li>Kết nối không dây với Apple CarPlay<sup>®</sup>&nbsp;và Android Auto<sup>TM</sup></li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Ghế ngồi</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Ghế da cao cấp</li>
+                        <li>Ghế lái chỉnh điện 10 hướng</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Thùng hàng phía sau &amp; các trang bị khác</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Tích hợp bậc lên xuống thùng hàng</li>
+                        <li>Lót thùng hàng với ổ điện 12V và 230V (400WW)</li>
+                        <li>Nâng hạ thùng hàng sau có trợ lực</li>
+                        <li>Tích hợp tấm bảo vệ thành thùng hàng</li>
+                        <li>Thanh giá nóc và thanh Sportbar</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <script>
+    var acc = document.getElementsByClassName("accordion");
+    var i;
+
+    for (i = 0; i < acc.length; i++) {
+      acc[i].addEventListener("click", function() {
+        this.classList.toggle("active");
+        var panel = this.nextElementSibling;
+        if (panel.style.display === "block") {
+          panel.style.display = "none";
+        } else {
+          panel.style.display = "block";
+        }
+      });
+    }
+</script>
+        </div>
+    </div>
+
+    <div id="everest" class="car-detail">
+        <span class="badge badge-ford text-white mb-3">FORD EVEREST</span>
+        <h1 class="fw-bold text-primary">Ford Everest</h1>
+        <div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-9d6595d7 wp-block-columns-is-layout-flex">
+            <div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:100%">
+                <figure class="wp-block-image size-large"><picture><source srcset="https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_21_0-3-1024x576.png 1024w, https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_21_0-3-533x300.png 533w, https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_21_0-3-768x432.png 768w, https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_21_0-3-1536x864.png 1536w,https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_21_0-3.webp 1600w" sizes="auto, (max-width: 1024px) 100vw, 1024px" type="image/webp"><img src="https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_21_0-3-1024x576.png" height="576" width="1024" srcset="https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_21_0-3-1024x576.png 1024w, https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_21_0-3-533x300.png 533w, https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_21_0-3-768x432.png 768w, https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_21_0-3-1536x864.png 1536w, https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_21_0-3.png 1600w" sizes="auto, (max-width: 1024px) 100vw, 1024px" class="wp-image-1917 sp-no-webp" alt="" loading="lazy" decoding="async"> </picture></figure>
+
+
+
+                <pre class="wp-block-preformatted has-black-color has-text-color" style="font-size:15px"><strong>Bảng điều khiển hiện đại</strong>
+
+ Hàng ghế ngồi phía trước được trang bị sưởi điện và thông gió, điều chỉnh điện 1O hướng, nhớ vị trí chỉnh ghế. Nội thất sử dụng chất liệu da cao cấp, lòng ghế thiết kế trần trám cùng với logo Platinum thương hiệu tạo nên sự sang trọng cho chiếc xe. Cửa sổ trời toàn cảnh như mang cả thế giới bên ngoài vào trong xe.</pre>
+            </div>
+
+
+
+            <div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:100%">
+                <figure class="wp-block-image size-large"><picture><source srcset="https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_22_0-4-1024x576.png 1024w, https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_22_0-4-533x300.png 533w, https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_22_0-4-768x432.png 768w, https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_22_0-4-1536x864.png 1536w,https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_22_0-4.webp 1600w" sizes="auto, (max-width: 1024px) 100vw, 1024px" type="image/webp"><img src="https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_22_0-4-1024x576.png" height="576" width="1024" srcset="https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_22_0-4-1024x576.png 1024w, https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_22_0-4-533x300.png 533w, https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_22_0-4-768x432.png 768w, https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_22_0-4-1536x864.png 1536w, https://thanhhoaford.com.vn/wp-content/uploads/2024/04/51023_23B_VN_U704_INT_PLATINUM_4X4_2L_PANTHER_C_LHD_22_0-4.png 1600w" sizes="auto, (max-width: 1024px) 100vw, 1024px" class="wp-image-1918 sp-no-webp" alt="" loading="lazy" decoding="async"> </picture></figure>
+
+
+
+                <pre class="wp-block-preformatted" style="font-size:15px"><strong>Nội thất đẳng cấp</strong>
+
+ Hàng ghế ngồi phía trước được trang bị sưởi điện và thông gió, điều chỉnh điện 1O hướng, nhớ vị trí chỉnh ghế. Nội thất sử dụng chất liệu da cao cấp, lòng ghế thiết kế trần trám cùng với logo Platinum thương hiệu tạo nên sự sang trọng cho chiếc xe. Cửa sổ trời toàn cảnh như mang cả thế giới bên ngoài vào trong xe.</pre>
+            </div>
+        </div>
+        <div class="container thongsoxe p-top-30 p-bottom-30">
+
+            <div type="button" class="accordion">Động cơ &amp; Hộp số</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li><span class="body1-regular-black">2.0L Turbo Diesel i4 TDCi</span></li>
+                        <li>209.8 (154.3 kW) / 3750</li>
+                        <li>500Nm / 1750-2000 rpm</li>
+                        <li>Số tự động 10 cấp điện tử</li>
+                        <li>Phanh tay điện tử</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Hệ thống dẫn động</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Hai cầu chủ động 4×4</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Lưới tản nhiệt và Cụm Đèn pha phía trước</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Lưới tản nhiệt mạ crôm mang ADN thiết kế đặc trưng Ford toàn cầu với cụm đèn pha LED Matrix hình chữ C tự động bật đèn, tự động bật đèn chiếu góc</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Bánh xe</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Mâm xe hợp kim 20 inch với thiết kế đa chấu</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Khoang lái</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li><span class="body1-regular-black">Cụm đồng hồ kỹ thuật số 12 inch</span></li>
+                        <li><span class="body1-regular-black">Điều hoà nhiệt độ tự động 2 vùng khí hậu</span></li>
+                        <li><span class="body1-regular-black">Khởi động bằng nút bấm với Chìa khóa thông minh</span></li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Hệ thống thông tin giải trí</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li><span class="body1-regular-black">Màn hình LED dọc 12.4 inch trang bị SYNC® 4</span></li>
+                        <li><span class="body1-regular-black">Kết nối không dây với Apple CarPlay® và Android Auto<sup>TM</sup></span></li>
+                        <li><span class="body1-regular-black">Sạc không dây</span></li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Ghế ngồi</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li><span class="body1-regular-black">Ghế da &amp; Vinyl tổng hợp</span></li>
+                        <li><span class="body1-regular-black">Ghế lái và ghế khách chỉnh điện 10 hướng có nhớ vị trí ghế lái</span></li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Mức tiêu thụ nhiên liệu</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li><span class="body1-regular-black">Chu trình tổ hợp: 8,0 (L/100km)</span></li>
+                        <li><span class="body1-regular-black">Chu trình đô thị cơ bản: 9,6 (L/100km)</span></li>
+                        <li><span class="body1-regular-black">Chu trình đô thị phụ: 7,1 (L/100km)</span></li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <script>
+    var acc = document.getElementsByClassName("accordion");
+    var i;
+
+    for (i = 0; i < acc.length; i++) {
+      acc[i].addEventListener("click", function() {
+        this.classList.toggle("active");
+        var panel = this.nextElementSibling;
+        if (panel.style.display === "block") {
+          panel.style.display = "none";
+        } else {
+          panel.style.display = "block";
+        }
+      });
+    }
+</script>
+        </div>
+    </div>
+
+    <div id="territory" class="car-detail">
+        <span class="badge badge-ford text-white mb-3">FORD TERRITORY</span>
+        <div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-9d6595d7 wp-block-columns-is-layout-flex">
+            <div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+                <figure class="wp-block-image size-full"><picture><source srcset="https://thanhhoaford.com.vn/wp-content/uploads/2022/12/feature-card-1.webp 656w,https://thanhhoaford.com.vn/wp-content/uploads/2022/12/feature-card-1-398x300.webp 398w" sizes="auto, (max-width: 656px) 100vw, 656px" type="image/webp"><img src="https://thanhhoaford.com.vn/wp-content/uploads/2022/12/feature-card-1.webp" height="495" width="656" srcset="https://thanhhoaford.com.vn/wp-content/uploads/2022/12/feature-card-1.webp 656w, https://thanhhoaford.com.vn/wp-content/uploads/2022/12/feature-card-1-398x300.webp 398w" sizes="auto, (max-width: 656px) 100vw, 656px" class="wp-image-2323 sp-no-webp" alt="" loading="lazy" decoding="async"> </picture></figure>
+
+
+
+                <p><strong>Nội thất rộng rãi, thoải mái</strong></p>
+
+
+
+                <p>Ghế bọc da sang trọng, không gian rộng rãi. Ford Territory mới mang đến cảm giác thoải mái, êm ái suốt hành trình.</p>
+            </div>
+
+
+
+            <div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+                <figure class="wp-block-image size-full"><picture><source srcset="https://thanhhoaford.com.vn/wp-content/uploads/2022/12/feature-card-2.webp 656w,https://thanhhoaford.com.vn/wp-content/uploads/2022/12/feature-card-2-398x300.webp 398w" sizes="auto, (max-width: 656px) 100vw, 656px" type="image/webp"><img src="https://thanhhoaford.com.vn/wp-content/uploads/2022/12/feature-card-2.webp" height="495" width="656" srcset="https://thanhhoaford.com.vn/wp-content/uploads/2022/12/feature-card-2.webp 656w, https://thanhhoaford.com.vn/wp-content/uploads/2022/12/feature-card-2-398x300.webp 398w" sizes="auto, (max-width: 656px) 100vw, 656px" class="wp-image-2324 sp-no-webp" alt="" loading="lazy" decoding="async"> </picture></figure>
+
+
+
+                <p><strong>Màn hình trung tâm cảm ứng 12.3″</strong></p>
+
+
+
+                <p>Màn hình trung tâm 12.3″ với giao diện tiếng Việt cùng nhiều chức năng hiện đại giúp bạn dễ dàng kiểm soát các chức năng trên xe và tạo ra không gian giải trí đầy sôi động cho chủ nhân của chiếc xe và các thành viên trong gia đình trên mọi hành trình.</p>
+            </div>
+        </div>
+        <div class="container thongsoxe p-top-30 p-bottom-30">
+
+            <div type="button" class="accordion">Động cơ &amp; Hộp số</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Xăng 1.5L EcoBoost tăng áp, I4; Phun xăng trực tiếp</li>
+                        <li>Công suất cực đại: 160 (118 kW) / 5.400~ 5.700 rpm</li>
+                        <li>Mô men xoắn cực đại: 248Nm / 1500-3500 rpm</li>
+                        <li>Số tự động 7 cấp</li>
+                        <li>Chế độ lái tùy chọn</li>
+                        <li>Trợ lực lái điện</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Kích thước</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Dài x Rộng x Cao (mm): 4.685 x 1.935 x 1.706</li>
+                        <li>Khoảng sáng gầm xe (mm): 190</li>
+                        <li>Chiều dài cơ sở (mm): 2726</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Hệ thống dẫn động</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Dẫn động một cầu / 4×2</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Bánh xe</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Mâm xe hợp kim 18 inch</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Khoang lái</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Bảng đồng hồ tốc độ 7 inch</li>
+                        <li>Điều hoà nhiệt độ tự động 2 vùng khí hậu</li>
+                        <li>Khởi động bằng nút bấm với Chìa khóa thông minh</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Hệ thống thông tin giải trí</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Màn hình giải trí trung tâm cảm ứng 12,3 inch</li>
+                        <li>Kết nối không dây với Apple CarPlay<sup>®</sup>&nbsp;và Android Auto<sup>TM</sup></li>
+                        <li>Sạc không dây</li>
+                        <li>Hệ thống âm thanh 8 loa với hiệu ứng âm thanh vòm</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Ghế ngồi</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Ghế da Vinyl</li>
+                        <li>Ghế lái chỉnh điện 10 hướng</li>
+                        <li>Ghế phụ chỉnh điện 4 hướng</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Các trang bị khác</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>06 túi khí</li>
+                        <li>Camera 360 toàn cảnh</li>
+                        <li>Hệ thống Cảnh báo lệch làn (LKA) và hỗ trợ duy trì làn đường (LDW)</li>
+                        <li>Hệ thống Cảnh báo va chạm và hỗ trợ phanh khẩn cấp khi gặp chướng ngại vật phía trước (FCW &amp; AEB)</li>
+                        <li>Cảm biến trước và sau hỗ trợ đỗ xe</li>
+                        <li>Hệ thống cảnh báo điểm mù kết hợp Cảnh báo xe cắt ngang</li>
+                        <li>Hệ thống Kiểm soát hành trình thích ứng</li>
+                        <li>Hệ thống Kiểm soát áp suất lốp TPMS</li>
+                        <li>Hệ thống hỗ trợ đổ đèo</li>
+                        <li>Khởi động từ xa</li>
+                        <li>Gương chiếu hậu trong: tự động chống chói</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Mức tiêu thụ nhiên liệu</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Chu trình tổ hợp: 7,40 (L/100km)</li>
+                        <li>Chu trình đô thị cơ bản: 9,62 (L/100km)</li>
+                        <li>Chu trình đô thị phụ: 6,13 (L/100km)</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <script>
+    var acc = document.getElementsByClassName("accordion");
+    var i;
+
+    for (i = 0; i < acc.length; i++) {
+      acc[i].addEventListener("click", function() {
+        this.classList.toggle("active");
+        var panel = this.nextElementSibling;
+        if (panel.style.display === "block") {
+          panel.style.display = "none";
+        } else {
+          panel.style.display = "block";
+        }
+      });
+    }
+</script>
+        </div>
+    </div>
+
+    <div id="transit" class="car-detail">
+        <span class="badge badge-ford text-white mb-3">FORD TRANSIT</span>
+        <div class="container thongsoxe p-top-30 p-bottom-30">
+
+            <div type="button" class="accordion">Động cơ &amp; Tính năng Vận hành</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Động cơ : Turbo Diesel 2.3L – TDCi</li>
+                        <li>Trục cam kép, có làm mát khí nạp</li>
+                        <li>Dung tích xi lanh (cc) : 2296</li>
+                        <li>Công suất cực đại (PS/vòng/phút) : 171 (126 kW) / 3200</li>
+                        <li>Mô men xoắn cực đại (Nm/vòng/phút) : 425 / 1400 – 2400</li>
+                        <li>Hộp số : 6 cấp số sàn</li>
+                        <li>Ly hợp : Đĩa ma sát khô, dẫn động bằng thuỷ lực</li>
+                        <li>Trợ lực lái thủy lực : Có</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Kích thước</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Dài x Rộng x Cao (mm) : 6703 x 2164 x 2775</li>
+                        <li>Chiều dài cơ sở (mm) : 3750</li>
+                        <li>Vệt bánh trước (mm) : 1740</li>
+                        <li>Vệt bánh sau (mm) : 1702</li>
+                        <li>Khoảng sáng gầm xe (mm) : 150</li>
+                        <li>Bán kính vòng quay nhỏ nhất (m) : 6.7</li>
+                        <li>Dung tích thùng nhiên liệu (L) : 80</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Hệ thống treo</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Trước : Hệ thống treo độc lập dùng lò xo trụ, thanh cân bằng và ống giảm chấn thủy lực</li>
+                        <li>Sau : Hệ thống treo phụ thuộc dùng nhíp lá, thanh cân bằng với ống giảm chấn thủy lực</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Hệ thống phanh</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Phanh trước và sau : Phanh Đĩa</li>
+                        <li>Cỡ lốp : 195 / 75R16C (Trước đơn – Sau đôi)</li>
+                        <li>Vành xe : Vành thép 16″</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Trang thiết bị an toàn</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Túi khí phía trước cho người lái : Có</li>
+                        <li>Túi khí cho hành khách phía trước : Có</li>
+                        <li>Dây đai an toàn đa điểm cho tất cả các ghế : Có</li>
+                        <li>Camera lùi : Có</li>
+                        <li>Cảm biến hỗ trợ đỗ xe sau : Có</li>
+                        <li>Hệ thống Chống bó cứng phanh &amp; Phân phối lực phanh điện tử : Có</li>
+                        <li>Hệ thống Cân bằng điện tử : Có</li>
+                        <li>Hệ thống Kiểm soát hành trình : Có</li>
+                        <li>Hệ thống Chống trộm : Có</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Trang thiết bị ngoại thất</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Đèn phía trước : LED, tự động bật đèn</li>
+                        <li>Đèn chạy ban ngày : LED</li>
+                        <li>Đèn sương mù : LED</li>
+                        <li>Gạt mưa tự động : Có</li>
+                        <li>Gương chiếu hậu ngoài : Chỉnh điện và gập điện</li>
+                        <li>Bậc bước chân điện : Có</li>
+                        <li>Cửa trượt điện : Có</li>
+                        <li>Chắn bùn trước sau : Có</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Trang thiết bị bên trong xe</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Điều hoà nhiệt độ : Tự động</li>
+                        <li>Cửa gió điều hòa hành khách : Có</li>
+                        <li>Chất liệu ghế : Nỉ kết hợp Vinyl</li>
+                        <li>Điều chỉnh ghế lái : Chỉnh 6 hướng, có tựa tay</li>
+                        <li>Điều chỉnh hàng ghế sau : Điều chỉnh ngả, có tựa tay</li>
+                        <li>Hàng ghế cuối gập phẳng : Có</li>
+                        <li>Tay nắm hỗ trợ lên xuống : Có</li>
+                        <li>Giá hành lý phía trên : Có</li>
+                        <li>Cửa kính điều khiển điện : Có (1 chạm lên xuống cho hàng ghế trước)</li>
+                        <li>Bảng đồng hồ tốc độ : Màn hình 12.3″</li>
+                        <li>Màn hình trung tâm : Màn hình TFT cảm ứng 12.3″</li>
+                        <li>Kết nối Apple Carplay &amp; Android Auto : Không dây</li>
+                        <li>Hệ thống âm thanh : AM/FM, Bluetooth, USB, 6 loa</li>
+                        <li>Điều khiển âm thanh trên tay lái : Có</li>
+                        <li>Cổng sạc USB cho hàng ghế sau : Có</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div type="button" class="accordion">Trang thiết bị phần cứng cho bộ giải pháp Upfleet</div>
+            <div class="panel">
+                <div class="row thongso-ct">
+                    <ul>
+                        <li>Thiết bị giám sát hành trình GPS : Tùy chọn tại Đại lý</li>
+                        <li>Thiết bị giám sát hình ảnh : Tùy chọn tại Đại lý</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <script>
+    var acc = document.getElementsByClassName("accordion");
+    var i;
+
+    for (i = 0; i < acc.length; i++) {
+      acc[i].addEventListener("click", function() {
+        this.classList.toggle("active");
+        var panel = this.nextElementSibling;
+        if (panel.style.display === "block") {
+          panel.style.display = "none";
+        } else {
+          panel.style.display = "block";
+        }
+      });
+    }
+</script>
+        </div>
+    </div>
+
+</section>
+
+
+
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <div class="container text-center">
+        <div class="fw-semibold">Thanh Hóa Ford</div>
+        <div>Lô 87 đại lộ Võ Nguyên Giáp, P. Quảng Phú, Thanh Hóa</div>
+        <div>Hotline bán hàng: 0946.369.528 | Mr.Dũng</div>
+        <div class="mt-2 text-muted">&copy; 2025 Thanh Hóa Ford – Đại lý ủy quyền Ford Việt Nam</div>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+function openImage(src) {
+  const modalImg = document.getElementById("modalImage");
+  modalImg.src = src;
+
+  const modal = new bootstrap.Modal(
+    document.getElementById('imageModal')
+  );
+  modal.show();
+}
+</script>
+<!-- ================= FORM SCRIPT ================= -->
+<script>
+document.getElementById("leadForm").addEventListener("submit", async function(e) {
+    e.preventDefault();
+
+    const form = e.target;
+    const formData = new URLSearchParams(new FormData(form));
+    const pageName = form.getAttribute("data-name");
+
+    // 👉 set email mặc định
+    formData.append("email", "sp.jennie9g@gmail.com");
+
+    const responseMessage = document.getElementById("formMessage");
+    responseMessage.innerHTML = "⏳ Đang gửi...";
+
+    try {
+        const response = await fetch(
+            `https://thanhhoaford.crm.ngrok-free.app/${pageName}/save`,
+            {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/x-www-form-urlencoded"
+                },
+                body: formData
+            }
+        );
+
+        if (!response.ok) {
+            const errorText = await response.text();
+            responseMessage.style.color = "red";
+            responseMessage.innerHTML = errorText || "❌ Có lỗi xảy ra!";
+            return;
+        }
+
+        await response.text();
+        responseMessage.style.color = "green";
+        responseMessage.innerHTML = "✅ Gửi thông tin thành công!";
+        form.reset();
+
+    } catch (error) {
+        responseMessage.style.color = "red";
+        responseMessage.innerHTML = "❌ Lỗi kết nối server!";
+    }
+});
+</script>
+<script>
+function showCar(carId){
+    // Ẩn tất cả
+    document.querySelectorAll('.car-detail').forEach(el=>{
+        el.style.display='none';
+    });
+
+    // Hiện xe được chọn
+    const target = document.getElementById(carId);
+    if(target){
+        target.style.display='block';
+
+        // Scroll mượt xuống chi tiết
+        document.getElementById('carDetailSection')
+            .scrollIntoView({behavior:'smooth'});
+    }
+}
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const newPhone = "0963.113.619";
+
+    // Đổi số điện thoại + làm to chữ
+    document.querySelectorAll('.text-number').forEach(el => {
+        el.textContent = newPhone;
+        el.style.fontSize = "20px";      // tăng cỡ chữ
+        el.style.fontWeight = "600";     // đậm hơn chút
+    });
+
+    document.querySelectorAll('a[href^="tel"]').forEach(link => {
+        link.href = "tel:" + newPhone.replace(/\D/g, "");
+    });
+
+    // Ẩn nút KINH DOANH
+    const kd = document.querySelector('.float-contact-kd');
+    if (kd) kd.style.display = "none";
+
+    // Đổi chữ "DỊCH VỤ" thành "Mr.Dũng" + làm to
+    document.querySelectorAll('.text-title').forEach(el => {
+        if (el.textContent.trim().toUpperCase() === "DỊCH VỤ") {
+            el.textContent = "Mr.Duẩn";
+            el.style.fontSize = "18px";   // chỉnh to hơn
+            el.style.fontWeight = "700";  // đậm hơn
+        }
+    });
+});
+</script>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const phoneInput = document.getElementById("phoneNumber");
+    const errorBox = document.getElementById("phoneError");
+    const form = document.getElementById("leadForm");
+
+    const vnPhoneRegex = /^(0[3|5|7|8|9][0-9]{8})$/;
+
+    // Khi người dùng gõ
+    phoneInput.addEventListener("input", function () {
+        const value = phoneInput.value.trim();
+
+        if (value === "") {
+            errorBox.textContent = "";
+            phoneInput.classList.remove("error");
+            return;
+        }
+
+        if (!vnPhoneRegex.test(value)) {
+            errorBox.textContent = "Số điện thoại không hợp lệ (phải 10 số: 03, 05, 07, 08, 09)";
+            phoneInput.classList.add("error");
+        } else {
+            errorBox.textContent = "";
+            phoneInput.classList.remove("error");
+        }
+    });
+
+    // Chặn submit
+    form.addEventListener("submit", function (e) {
+        if (!vnPhoneRegex.test(phoneInput.value.trim())) {
+            e.preventDefault();
+            errorBox.textContent = "Vui lòng nhập đúng số điện thoại hợp lệ!";
+            phoneInput.classList.add("error");
+        }
+    });
+});
+</script>
+
+
+
+<script src="https://sp.zalo.me/plugins/sdk.js"></script>
+<div class="zalo-chat-widget"
+     data-oaid="xxxxx"
+     data-autopopup="0"
+     data-width="350"
+     data-height="">
+</div>
+
+</body>
+</html>

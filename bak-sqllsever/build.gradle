@@ -1,0 +1,21 @@
+
+plugins {
+	id 'org.springframework.boot' version '3.3.1'
+	id 'io.spring.dependency-management' version '1.1.3'
+	id 'java'
+}
+
+group = 'com.example'
+version = '1.0.0'
+sourceCompatibility = '17'
+
+repositories {
+	mavenCentral() // quan trọng, phải có để Gradle tải MSSQL JDBC driver
+}
+
+dependencies {
+	implementation 'org.springframework.boot:spring-boot-starter-web'
+	implementation 'org.springframework.boot:spring-boot-starter-jdbc'
+	implementation 'com.microsoft.sqlserver:mssql-jdbc:9.4.1.jre8'
+	testImplementation 'org.springframework.boot:spring-boot-starter-test'
+}
